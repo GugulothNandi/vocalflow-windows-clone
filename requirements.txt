@@ -1,0 +1,5 @@
+sounddevice
+keyboard
+pyperclip
+requests
+numpy
